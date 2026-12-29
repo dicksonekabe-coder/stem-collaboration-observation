@@ -1,0 +1,31 @@
+# ---- Data: never commit (IRB / participant confidentiality) ----
+data/raw/*
+data/clean/*
+data/private/*
+!data/**/.gitkeep
+!data/README.md
+*.xlsx
+*.xls
+*.csv
+*.sav
+*.spv
+*.rds
+*.RData
+
+# ---- Outputs that may contain identifiers ----
+output/*
+!output/.gitkeep
+
+# ---- R / RStudio ----
+.Rhistory
+.Rapp.history
+.Rproj.user/
+*.Rproj
+.Ruserdata
+renv/library/
+renv/staging/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
